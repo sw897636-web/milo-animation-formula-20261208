@@ -9,7 +9,7 @@ Entry for the [Scene-Locked: The Milo Animation Formula](https://make.fun/bounty
 ## What it does
 
 `main.py` (Python 3.13, standard library only) writes one text to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`): a 947-character
+`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`): a 976-character
 formula for AI animation video of **Milo the Orange Cat and the Rain Lantern**
 that holds character, sound, and visual quality steady scene after scene.
 
